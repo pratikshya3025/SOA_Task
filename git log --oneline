@@ -1,0 +1,18 @@
+[1mdiff --git a/docs/git.txt b/docs/git.txt[m
+[1mindex ed6dd99..ead87fe 100644[m
+[1m--- a/docs/git.txt[m
+[1m+++ b/docs/git.txt[m
+[36m@@ -6,4 +6,10 @@[m [mGit helps developers collaborate, track changes, and manage versions of projects[m
+ [m
+ Difference between Git and GitHub.[m
+ Git is a version control tool.[m
+[31m-GitHub is a cloud platform that hosts Git repositories.[m
+\ No newline at end of file[m
+[32m+[m[32mGitHub is a cloud platform that hosts Git repositories.[m
+[32m+[m
+[32m+[m[32mThree git commands learned[m
+[32m+[m
+[32m+[m[32mgit init[m
+[32m+[m[32mgit add[m
+[32m+[m[32mgit commit[m
+\ No newline at end of file[m
