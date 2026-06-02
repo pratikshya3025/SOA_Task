@@ -12,3 +12,5 @@ My top 5 learnings
 
 5\. Working with branches and GitHub
 
+6\. Learned how to create Pull Requests on GitHub
+
